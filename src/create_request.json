@@ -1,0 +1,40 @@
+{
+    "customer_order_reference": "70000001",
+    "addressbook": {
+        "country": "GB"
+    },
+    "order_products": [
+        {
+            "product_code": "274181",
+            "quantity": 1,
+            "addressbook": {
+                "address": "Covent Garden",
+                "address2": "",
+                "city": "London",
+                "province": "",
+                "postal_code": "NR33 7NL",
+                "country": "GB",
+                "email": "endconsumer@bigecommercewebsite.com",
+                "name": "Test Company",
+                "phone": "0684541247",
+                "comments": ""
+            }
+        },
+        {
+            "product_code": "99999",
+            "quantity": 1,
+            "addressbook": {
+                "address": "Covent Garden",
+                "address2": "",
+                "city": "London",
+                "province": "",
+                "postal_code": "NR33 7NL",
+                "country": "GB",
+                "email": "endconsumer@bigecommercewebsite.com",
+                "name": "Test Company",
+                "phone": "0684541247",
+                "comments": ""
+            }
+        }
+    ]
+}
